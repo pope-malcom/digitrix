@@ -5945,7 +5945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0290c31e-8194-4bac-97c6-01847768b947")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR054"
 			(at 81.28 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6005,7 +6005,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/54d07c5f-969e-47e1-bf8c-9c10a3d59c7b"
-					(reference "#PWR052")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -6022,7 +6022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "657f1c64-1a2f-4c75-9596-9bcac45187cc")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR055"
 			(at 130.81 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6082,7 +6082,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/54d07c5f-969e-47e1-bf8c-9c10a3d59c7b"
-					(reference "#PWR053")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)

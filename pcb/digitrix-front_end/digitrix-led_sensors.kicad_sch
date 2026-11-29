@@ -468,7 +468,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20c33aa7-6d0a-4211-8c84-416f7e0df37e")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR053"
 			(at 62.23 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -528,7 +528,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/57dd2738-13f1-4c7a-a51c-965f83dfe6b0"
-					(reference "#PWR051")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)

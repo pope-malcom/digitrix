@@ -446,9 +446,9 @@
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
-      "footprint_filter": "ignore",
+      "footprint_filter": "warning",
       "footprint_link_issues": "warning",
-      "four_way_junction": "ignore",
+      "four_way_junction": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
       "isolated_pin_label": "warning",
@@ -472,8 +472,8 @@
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
-      "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
+      "simulation_model_issue": "warning",
+      "single_global_label": "warning",
       "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
@@ -599,12 +599,96 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Price/Stock",
+          "name": "Arrow Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Product Page",
+          "name": "Product Page",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Part Number",
+          "name": "Arrow Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -644,22 +728,43 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "digitrix-front_end.kicad_sch",
-        "name": "digitrix-front_end",
-        "uuid": "af116e35-4d14-41b9-aaca-f9f72747abe3"
+        "filename": "digitrix-main.kicad_sch",
+        "name": "digitrix-main",
+        "uuid": "c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c"
       }
     ],
-    "used_designators": "DS1-12,U1-2",
+    "used_designators": "DS1-24,U1-17,#PWR1-49,#PWR54-58,D1-7,L1-3,R1-136,C1-3,C17-28",
     "variants": []
   },
   "sheets": [
     [
-      "af116e35-4d14-41b9-aaca-f9f72747abe3",
-      "digitrix-front_end"
+      "c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c",
+      "digitrix-main"
+    ],
+    [
+      "7e58991b-7d91-43ef-b223-04e0bd7008f2",
+      "digitrix-led_groups"
+    ],
+    [
+      "0be8b8ec-1850-4ead-b07d-ad8c9ce365c1",
+      "digitrix-single_leds"
+    ],
+    [
+      "ab1ba126-15ae-4c77-af91-10c03cfc1ad7",
+      "digitrix-led_power"
+    ],
+    [
+      "57dd2738-13f1-4c7a-a51c-965f83dfe6b0",
+      "digitrix-led_sensors"
+    ],
+    [
+      "54d07c5f-969e-47e1-bf8c-9c10a3d59c7b",
+      "digitrix-led_connector"
     ]
   ],
   "text_variables": {
-    "PCB": "Digitrix - Front End",
+    "LED_RESISTOR": "270Ω",
+    "PCB_NAME": "Digitrix - Front End",
     "REV": "0",
     "VER": "1"
   },

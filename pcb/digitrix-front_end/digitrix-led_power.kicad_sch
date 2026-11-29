@@ -32638,12 +32638,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1060812a-5e9f-4ae4-af85-20e1ec2c89f3")
-		(property "Reference" "C19"
+		(property "Reference" "C20"
 			(at 105.41 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32718,7 +32718,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "C19")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -32809,12 +32809,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "201014ae-f771-4a49-b13d-f7f8573e2336")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR049"
 			(at 22.86 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -32874,7 +32874,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "#PWR047")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -32965,11 +32965,11 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d8adb7e-8f3a-4822-89a0-de9e882ea20f")
-		(property "Reference" "C15"
+		(property "Reference" "C18"
 			(at 36.83 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33044,7 +33044,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "C15")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -33057,11 +33057,11 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "444a15a8-bf29-4b2c-be0a-e516eb108bd7")
-		(property "Reference" "C14"
+		(property "Reference" "C17"
 			(at 25.4 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33136,7 +33136,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "C14")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -33149,7 +33149,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -33247,7 +33247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "493e4c29-6904-4970-af7c-44effda65f27")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR047"
 			(at 276.86 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -33307,7 +33307,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "#PWR052")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -33320,11 +33320,11 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51d31d77-55e8-457d-8b62-8023300d9284")
-		(property "Reference" "C22"
+		(property "Reference" "C16"
 			(at 127 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33399,7 +33399,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "C22")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -33412,12 +33412,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6554d3d8-0fde-4a35-9bb9-3282d2a70769")
-		(property "Reference" "R105"
+		(property "Reference" "R107"
 			(at 104.14 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33492,7 +33492,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "R105")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -33505,12 +33505,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6fb685fc-856a-4958-a89a-6dddb275e2c1")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR051"
 			(at 107.95 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -33570,7 +33570,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "#PWR049")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -33583,11 +33583,11 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fe67a00-15fc-457b-8c9a-f04012cc3184")
-		(property "Reference" "C16"
+		(property "Reference" "C19"
 			(at 48.26 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33662,7 +33662,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "C16")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -33675,12 +33675,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70f3ab93-3c92-4067-89a4-c0f5d36fd050")
-		(property "Reference" "R106"
+		(property "Reference" "R103"
 			(at 137.16 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33755,7 +33755,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "R106")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -33768,12 +33768,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e6f15fa-1bfb-42d3-895c-d6992fb17657")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR052"
 			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -33833,7 +33833,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "#PWR051")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -33846,11 +33846,11 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83c00b0e-507a-428a-aeb6-18147dab161b")
-		(property "Reference" "C20"
+		(property "Reference" "C15"
 			(at 115.57 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33925,7 +33925,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "C20")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -34016,12 +34016,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99cb5619-9b99-4a9b-ae5f-4d59a7f2d215")
-		(property "Reference" "R104"
+		(property "Reference" "R106"
 			(at 57.15 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34096,7 +34096,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "R104")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -34109,7 +34109,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -34200,7 +34200,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -34416,12 +34416,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e22cdadd-c174-4945-9800-7234ef6de8b7")
-		(property "Reference" "C18"
+		(property "Reference" "C14"
 			(at 66.04 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34496,7 +34496,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "C18")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -34509,12 +34509,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e298b3cd-bad6-4b7d-9e34-b656dd4b759a")
-		(property "Reference" "R103"
+		(property "Reference" "R104"
 			(at 57.15 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34589,7 +34589,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "R103")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -34602,11 +34602,11 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4ffce27-79a0-4c2c-a328-70e33f7d2b26")
-		(property "Reference" "C17"
+		(property "Reference" "C22"
 			(at 71.12 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34681,7 +34681,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "C17")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -34694,12 +34694,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef97bd29-4c9c-4d9e-ae9e-a5e9e3ac63c9")
-		(property "Reference" "R107"
+		(property "Reference" "R105"
 			(at 137.16 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34774,7 +34774,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "R107")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -34787,12 +34787,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f965379a-8f2f-4fd6-b631-62a0f6525e6b")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR048"
 			(at 124.46 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -34852,7 +34852,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "#PWR050")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -34865,7 +34865,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -34958,12 +34958,12 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd6cdfe6-03c9-462d-ba08-a9fefe9ce179")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR050"
 			(at 68.58 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -35023,7 +35023,7 @@
 		(instances
 			(project "digitrix-front_end"
 				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/ab1ba126-15ae-4c77-af91-10c03cfc1ad7"
-					(reference "#PWR048")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)

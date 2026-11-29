@@ -519,7 +519,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.3,
@@ -582,7 +582,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -780,7 +780,7 @@
         "uuid": "c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c"
       }
     ],
-    "used_designators": "DS1-24,U1-17,#PWR1-49,#PWR54-58,D1-7,L1-3,R1-136,C1-3,C17-28",
+    "used_designators": "DS1-24,U1-17,#PWR1-62,D1-7,L1-3,R1-136,#FLG1-3,C1-28,J1,H1-6",
     "variants": []
   },
   "sheets": [
@@ -797,10 +797,6 @@
       "digitrix-single_leds"
     ],
     [
-      "ab1ba126-15ae-4c77-af91-10c03cfc1ad7",
-      "digitrix-led_power"
-    ],
-    [
       "57dd2738-13f1-4c7a-a51c-965f83dfe6b0",
       "digitrix-led_sensors"
     ],
@@ -812,7 +808,7 @@
   "text_variables": {
     "LED_RESISTOR": "270Ω",
     "PCB_NAME": "Digitrix - Front End",
-    "REV": "0",
+    "REV": "1",
     "VER": "1"
   },
   "tuning_profiles": {

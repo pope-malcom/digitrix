@@ -5,7 +5,7 @@
 	(uuid "193d421e-4f99-46a3-8d0e-170aa4996c15")
 	(paper "A4")
 	(title_block
-		(date "2026-11-28")
+		(date "2026-11-29")
 		(rev "V${VER}R${REV}")
 		(company "S^{3}I")
 	)

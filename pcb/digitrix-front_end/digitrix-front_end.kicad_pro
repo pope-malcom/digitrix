@@ -76,36 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "lib_footprint_mismatch|122555000|69280000|30dd8451-60f1-4744-b5e9-6dfdc6f13bf2|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|122555000|93280000|6aeeea03-929d-4902-8fad-4d2761434419|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|212555000|69280000|3c653dfb-171d-4bd2-9346-d0ea56830b97|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|212555000|93280000|d0cecb3a-4f89-4471-abc1-1c2de15b1d3d|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|32555000|69280000|de36fefc-0615-4b5a-8906-e495d538f628|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|32555000|93280000|816b05ab-6834-4840-bfea-d8b44444b9f1|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "starved_thermal|154038278|72771000|ede5f816-0b54-4c68-9b74-e1139fbf150f|93ec2602-f62f-4261-adef-1b72412307e0|F.Cu",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -191,7 +162,7 @@
         "min_track_width": 0.1,
         "min_via_annular_width": 0.05,
         "min_via_diameter": 0.4,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -619,7 +590,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../board_files/digitrix-front_end-v1r1/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

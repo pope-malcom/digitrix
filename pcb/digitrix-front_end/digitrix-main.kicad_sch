@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${PCB_NAME}: Top sheet")
-		(date "2026-11-29")
+		(date "2026-12-02")
 		(rev "V${VER}R${REV}")
 		(company "S^{3}I")
 	)

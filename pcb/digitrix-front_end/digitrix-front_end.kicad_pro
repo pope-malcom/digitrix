@@ -799,7 +799,7 @@
         "uuid": "c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c"
       }
     ],
-    "used_designators": "U1-17,DS1-24,L1-3,D1-7,#PWR1-62,R1-136,#FLG1-3,C1-28,J1,H1-6",
+    "used_designators": "DS1-24,U1-17,#PWR1-62,D1-7,L1-3,R1-136,#FLG1-3,C1-28,J1,H1-6",
     "variants": []
   },
   "sheets": [

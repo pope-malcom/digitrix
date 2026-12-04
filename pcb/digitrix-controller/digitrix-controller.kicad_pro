@@ -672,6 +672,10 @@
     [
       "bdb11288-2aa7-4303-bb5b-d509b5086804",
       "digitrix-controller-MCU"
+    ],
+    [
+      "d9038571-58cc-40b3-99d5-2c397c98b8fd",
+      "digitrix-controller-connector"
     ]
   ],
   "text_variables": {

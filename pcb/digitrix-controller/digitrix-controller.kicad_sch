@@ -1261,6 +1261,311 @@
 			)
 		)
 	)
+	(sheet
+		(at 110.49 41.91)
+		(size 30.48 82.804)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d9038571-58cc-40b3-99d5-2c397c98b8fd")
+		(property "Sheetname" "digitrix-controller-connector"
+			(at 122.428 41.402 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "digitrix-controller-connector.kicad_sch"
+			(at 110.49 125.2986 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "G1_CLK" input
+			(at 140.97 44.45 0)
+			(uuid "47f62930-0902-447c-85a9-8f804f12eb5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G1_DATA" input
+			(at 140.97 46.99 0)
+			(uuid "49521176-ecd8-48c1-80e0-b7526f71d4a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G1_LK" input
+			(at 140.97 49.53 0)
+			(uuid "384609a8-5746-426b-a1e2-670d10df3a50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G2_CLK" input
+			(at 140.97 53.34 0)
+			(uuid "d107f702-9255-4093-9626-2fa39404577d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G2_DATA" input
+			(at 140.97 55.88 0)
+			(uuid "4a961162-e7f1-47bb-89af-f746834c4879")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G2_LK" input
+			(at 140.97 58.42 0)
+			(uuid "c9fbd40f-df6b-43ea-9495-416ee308da5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G3_CLK" input
+			(at 110.49 44.45 180)
+			(uuid "984005bf-3f42-46d5-9dc9-ea14d70c10e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G3_DATA" input
+			(at 110.49 46.99 180)
+			(uuid "2e3b9be7-2774-4729-aedd-4061ca81a4b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G3_LK" input
+			(at 110.49 49.53 180)
+			(uuid "99e193ed-1193-4e0c-8ded-262beb90d0c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G4_CLK" input
+			(at 110.49 53.34 180)
+			(uuid "d060c237-7d5a-49d8-a2f1-b3ab7063409c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G4_DATA" input
+			(at 110.49 55.88 180)
+			(uuid "ac826c07-b50f-4a78-8f8d-ed9e5db2112b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G4_LK" input
+			(at 110.49 58.42 180)
+			(uuid "7d16b949-73e2-4322-a12e-d33194fceff4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G5_CLK" input
+			(at 110.49 62.23 180)
+			(uuid "bdaa1249-4cd9-4c2e-9b36-75b6030e297c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G5_DATA" input
+			(at 110.49 64.77 180)
+			(uuid "5815de9a-15ec-44dc-966c-e3a70a9753f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G5_LK" input
+			(at 110.49 67.31 180)
+			(uuid "977acb9c-f2eb-4d85-988c-4a827c7556d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G6_CLK" input
+			(at 110.49 71.12 180)
+			(uuid "17616a99-5510-4304-b485-5cf3b29b71eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G6_DATA" input
+			(at 110.49 73.66 180)
+			(uuid "de645c9d-cdd0-4456-ae17-9f088c3ad042")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G6_LK" input
+			(at 110.49 76.2 180)
+			(uuid "3f5533a9-4bfb-4934-bf4d-8411e8471766")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G7_CLK" input
+			(at 110.49 80.01 180)
+			(uuid "c6d0efad-30de-43ef-ab23-d4763461fb10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G7_DATA" input
+			(at 110.49 82.55 180)
+			(uuid "111dff34-dd6d-44e5-8a5b-4809fa2d6b07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G7_LK" input
+			(at 110.49 85.09 180)
+			(uuid "0c9877a1-4c4f-4139-824c-52835dc0b261")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 110.49 115.57 180)
+			(uuid "c1e528ac-9e6e-4c8c-9ec9-44ff90d264da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" input
+			(at 110.49 111.76 180)
+			(uuid "e99a57f3-8c5c-4b05-b563-121dacee145d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{OE}" input
+			(at 140.97 91.44 0)
+			(uuid "70b1e86d-77ce-4e0d-9132-d3aeec1074e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{RESET}" input
+			(at 140.97 93.98 0)
+			(uuid "266c7465-59a9-4e27-a5b3-1bc258dae84f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3" input
+			(at 121.92 41.91 90)
+			(uuid "b2b6b835-1c80-429a-bdc9-af91ca364db8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "digitrix-controller"
+				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6"
+					(page "3")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

@@ -827,7 +827,7 @@
   "text_variables": {
     "LED_RESISTOR": "270Ω",
     "PCB_NAME": "Digitrix - Front End",
-    "REV": "1",
+    "REV": "2",
     "VER": "1"
   },
   "tuning_profiles": {

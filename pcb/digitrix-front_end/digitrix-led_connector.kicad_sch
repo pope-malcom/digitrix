@@ -10,7 +10,7 @@
 		(company "S^{3}I")
 	)
 	(lib_symbols
-		(symbol "Digitrix:DF12NB_5.0_-40DP-0.5V_51_"
+		(symbol "Digitrix:DF12NB(5.0)-40DP-0.5V(51)"
 			(pin_names
 				(offset 1.016)
 			)
@@ -30,7 +30,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Value" "DF12NB_5.0_-40DP-0.5V_51_"
+			(property "Value" "DF12NB(5.0)-40DP-0.5V(51)"
 				(at 0.254 -27.686 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -41,7 +41,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Footprint" "Digitrix:HRS_DF12NB_5.0_-40DP-0.5V_51_"
+			(property "Footprint" "Digitrix:HRS_DF12NB(5.0)-40DP-0.5V(51)"
 				(at 0 -30.734 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -54,7 +54,7 @@
 				)
 			)
 			(property "Datasheet" "kicad-embed://DF12-datasheet.pdf"
-				(at 0 -40.386 0)
+				(at 0 -35.306 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -78,7 +78,7 @@
 				)
 			)
 			(property "MANUFACTURER" "Hirose Electric Co Ltd"
-				(at 0 -42.418 0)
+				(at 0 -37.338 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -90,7 +90,7 @@
 				)
 			)
 			(property "MPN" "DF12NB(5.0)-40DP-0.5V(51)"
-				(at 0.254 -44.45 0)
+				(at 0.254 -39.37 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -101,7 +101,7 @@
 					(justify bottom)
 				)
 			)
-			(symbol "DF12NB_5.0_-40DP-0.5V_51__0_0"
+			(symbol "DF12NB(5.0)-40DP-0.5V(51)_0_0"
 				(rectangle
 					(start -7.62 27.94)
 					(end 7.62 -25.4)
@@ -546,7 +546,7 @@
 					)
 				)
 			)
-			(symbol "DF12NB_5.0_-40DP-0.5V_51__1_0"
+			(symbol "DF12NB(5.0)-40DP-0.5V(51)_1_0"
 				(pin passive line
 					(at -10.16 25.4 0)
 					(length 2.54)
@@ -6491,7 +6491,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Digitrix:DF12NB_5.0_-40DP-0.5V_51_")
+		(lib_id "Digitrix:DF12NB(5.0)-40DP-0.5V(51)")
 		(at 105.41 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -6512,7 +6512,7 @@
 				)
 			)
 		)
-		(property "Value" "DF12NB_5.0_-40DP-0.5V_51_"
+		(property "Value" "DF12NB(5.0)-40DP-0.5V(51)"
 			(at 105.41 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6522,7 +6522,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Digitrix:HRS_DF12NB_5.0_-40DP-0.5V_51_"
+		(property "Footprint" "Digitrix:HRS_DF12NB(5.0)-40DP-0.5V(51)"
 			(at 105.41 104.394 0)
 			(hide yes)
 			(show_name no)
@@ -6535,7 +6535,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://DF12-datasheet.pdf"
-			(at 105.41 114.046 0)
+			(at 105.41 108.966 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6559,7 +6559,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Hirose Electric Co Ltd"
-			(at 105.41 116.078 0)
+			(at 105.41 110.998 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6571,7 +6571,7 @@
 			)
 		)
 		(property "MPN" "DF12NB(5.0)-40DP-0.5V(51)"
-			(at 105.664 118.11 0)
+			(at 105.664 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

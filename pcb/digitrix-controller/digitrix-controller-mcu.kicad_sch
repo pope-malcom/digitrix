@@ -157789,7 +157789,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 69.85) (xy 60.96 69.85)
+			(xy 45.72 69.85) (xy 60.96 69.85)
 		)
 		(stroke
 			(width 0)
@@ -157889,7 +157889,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 72.39) (xy 52.07 72.39)
+			(xy 39.37 72.39) (xy 40.64 72.39)
 		)
 		(stroke
 			(width 0)
@@ -158129,7 +158129,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 72.39) (xy 60.96 72.39)
+			(xy 45.72 72.39) (xy 60.96 72.39)
 		)
 		(stroke
 			(width 0)
@@ -158289,7 +158289,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 69.85) (xy 52.07 69.85)
+			(xy 39.37 69.85) (xy 40.64 69.85)
 		)
 		(stroke
 			(width 0)
@@ -159007,9 +159007,29 @@
 		)
 		(uuid "ad0cc508-c020-4611-a08c-4af5473a5daf")
 	)
-	(hierarchical_label "USB_DP"
+	(label "USB_D_MCU+"
+		(at 59.69 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bd6a9629-0e28-48f2-b3ff-dcefa1e34e7d")
+	)
+	(label "USB_D_MCU-"
+		(at 59.69 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef817748-64c5-43b1-a9fb-03de424ebf98")
+	)
+	(hierarchical_label "USB_D+"
 		(shape input)
-		(at 50.8 72.39 180)
+		(at 39.37 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -159326,9 +159346,9 @@
 		)
 		(uuid "a599fcd8-fd81-49bb-aa23-39ec6d4675a1")
 	)
-	(hierarchical_label "USB_DM"
+	(hierarchical_label "USB_D-"
 		(shape input)
-		(at 50.8 69.85 180)
+		(at 39.37 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -160191,7 +160211,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 54.61 69.85 90)
+		(at 43.18 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -160201,7 +160221,7 @@
 		(dnp no)
 		(uuid "652ff16b-6c8d-4485-aa40-12d5089fa2b7")
 		(property "Reference" "R1"
-			(at 54.61 68.072 90)
+			(at 43.18 68.072 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -160211,7 +160231,7 @@
 			)
 		)
 		(property "Value" "27Ω"
-			(at 54.61 66.548 90)
+			(at 43.18 66.548 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -160221,7 +160241,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 54.61 69.85 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160232,7 +160252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 69.85 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160243,7 +160263,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 54.61 69.85 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160254,7 +160274,7 @@
 			)
 		)
 		(property "LCSC Part #" "C25190"
-			(at 54.61 69.85 90)
+			(at 43.18 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160462,7 +160482,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 54.61 72.39 90)
+		(at 43.18 72.39 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -160473,7 +160493,7 @@
 		(dnp no)
 		(uuid "8a01bf83-2abc-4333-b117-b6afc085dd41")
 		(property "Reference" "R2"
-			(at 54.61 74.168 90)
+			(at 43.18 74.168 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -160483,7 +160503,7 @@
 			)
 		)
 		(property "Value" "27Ω"
-			(at 54.61 75.692 90)
+			(at 43.18 75.692 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -160493,7 +160513,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 54.61 72.39 0)
+			(at 43.18 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160504,7 +160524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 72.39 0)
+			(at 43.18 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160515,7 +160535,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 54.61 72.39 0)
+			(at 43.18 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160526,7 +160546,7 @@
 			)
 		)
 		(property "LCSC Part #" "C25190"
-			(at 54.61 72.39 90)
+			(at 43.18 72.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

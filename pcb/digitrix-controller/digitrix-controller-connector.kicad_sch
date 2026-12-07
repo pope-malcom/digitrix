@@ -5256,6 +5256,10 @@
 		(color 0 0 0 0)
 		(uuid "ef75de14-4065-4244-9550-a9383e56a879")
 	)
+	(no_connect
+		(at 274.32 49.53)
+		(uuid "c166b4d5-af5c-46e4-b3d6-b36a76da35e9")
+	)
 	(wire
 		(pts
 			(xy 130.81 71.12) (xy 130.81 83.82)
@@ -5920,6 +5924,17 @@
 		)
 		(uuid "60afea8d-af68-4f59-9f2b-f40b326506d4")
 	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 251.46 49.53 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "60dc3054-ea40-4d39-aab4-812112f564f9")
+	)
 	(hierarchical_label "G4_CLK"
 		(shape input)
 		(at 118.11 91.44 0)
@@ -6164,17 +6179,6 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 274.32 49.53 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "eb630095-0cb4-468f-8a02-21d805a029b4")
-	)
-	(hierarchical_label "GND"
-		(shape input)
 		(at 276.86 24.13 270)
 		(effects
 			(font
@@ -6183,17 +6187,6 @@
 			(justify right)
 		)
 		(uuid "f3509a34-5f45-44a2-b08c-4f3f9e88676b")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 251.46 49.53 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f6b16255-e59b-4600-ad0a-4a18da42959d")
 	)
 	(hierarchical_label "G6_DATA"
 		(shape input)

@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 2.7,
-          "height": 5.0,
-          "width": 5.0
+          "drill": 0.0,
+          "height": 0.55,
+          "width": 1.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -65,7 +65,7 @@
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
+          "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.5
         }
       },
@@ -713,7 +713,7 @@
         "uuid": "d7dd8bc2-bbf7-41ba-99c4-72731ea281d6"
       }
     ],
-    "used_designators": "U1-2,L1,#PWR1,#PWR56-61,SW1,H1-6,C1-23,#FLG1-2,R1-7,Y1,J1-3",
+    "used_designators": "U1-2,U14-15,#PWR1,#PWR48-61,L1-2,H1-6,SW1,C1-34,#FLG1-2,R1-7,R103-114,Y1,J1-3,D7-8",
     "variants": []
   },
   "sheets": [
@@ -732,6 +732,10 @@
     [
       "f3310e95-e5be-4e54-bf7f-9393dfd632f4",
       "digitrix-controller-usb"
+    ],
+    [
+      "d4d2f9e6-1f55-4acb-a135-578947c1b558",
+      "digitrix-controller-power"
     ]
   ],
   "text_variables": {

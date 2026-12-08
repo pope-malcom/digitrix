@@ -948,6 +948,52 @@
 		)
 	)
 	(sheet
+		(at 250.19 68.58)
+		(size 29.21 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cd33e00c-e77b-4432-8e12-dc8b8553a3a3")
+		(property "Sheetname" "digitrix-controller-LoRa"
+			(at 250.19 67.8684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "digitrix-controller-LoRa.kicad_sch"
+			(at 250.19 109.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "digitrix-controller"
+				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 74.93 66.04)
 		(size 16.51 20.32)
 		(exclude_from_sim no)

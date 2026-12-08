@@ -721,7 +721,7 @@
         "uuid": "d7dd8bc2-bbf7-41ba-99c4-72731ea281d6"
       }
     ],
-    "used_designators": "U1-2,U14-15,#PWR1,#PWR48-61,L1-2,H1-6,SW1,C1-36,#FLG1-5,R1-7,R103-114,Y1,J1-3,D7-8",
+    "used_designators": "U1-3,U14-15,#PWR1,#PWR48-61,L1-2,H1-6,SW1,C1-36,#FLG1-5,R1-7,R103-114,Y1,J1-3,D7-8",
     "variants": []
   },
   "sheets": [
@@ -748,6 +748,10 @@
     [
       "d3ed0158-0a9f-424e-a644-e749b91a5bd1",
       "digitrix-controller-RTC"
+    ],
+    [
+      "cd33e00c-e77b-4432-8e12-dc8b8553a3a3",
+      "digitrix-controller-LoRa"
     ]
   ],
   "text_variables": {

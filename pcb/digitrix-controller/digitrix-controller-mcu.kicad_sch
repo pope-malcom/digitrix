@@ -157426,6 +157426,17 @@
 		)
 		(uuid "a30076d9-a540-4e6b-817b-17fdc412d780")
 	)
+	(text "Connected to I2C0"
+		(exclude_from_sim no)
+		(at 117.602 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6f09c76-7408-4398-abad-da4c829dbc65")
+	)
 	(text "Internal VREG not used as specified \ninductor is not available. VREG can \nbe shut down by software to save ~400μA"
 		(exclude_from_sim no)
 		(at 102.362 33.528 0)
@@ -157739,7 +157750,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 80.01) (xy 111.76 80.01)
+			(xy 109.22 87.63) (xy 111.76 87.63)
 		)
 		(stroke
 			(width 0)
@@ -157819,7 +157830,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 69.85) (xy 111.76 69.85)
+			(xy 109.22 82.55) (xy 111.76 82.55)
 		)
 		(stroke
 			(width 0)
@@ -157839,7 +157850,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 59.69) (xy 111.76 59.69)
+			(xy 109.22 77.47) (xy 111.76 77.47)
 		)
 		(stroke
 			(width 0)
@@ -157859,7 +157870,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 82.55) (xy 111.76 82.55)
+			(xy 109.22 90.17) (xy 111.76 90.17)
 		)
 		(stroke
 			(width 0)
@@ -157989,7 +158000,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 57.15) (xy 111.76 57.15)
+			(xy 109.22 74.93) (xy 111.76 74.93)
 		)
 		(stroke
 			(width 0)
@@ -158609,7 +158620,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 72.39) (xy 111.76 72.39)
+			(xy 109.22 85.09) (xy 111.76 85.09)
 		)
 		(stroke
 			(width 0)
@@ -158729,7 +158740,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 62.23) (xy 111.76 62.23)
+			(xy 109.22 80.01) (xy 111.76 80.01)
 		)
 		(stroke
 			(width 0)
@@ -159071,7 +159082,7 @@
 	)
 	(hierarchical_label "G2_CLK"
 		(shape input)
-		(at 111.76 59.69 0)
+		(at 111.76 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -159093,7 +159104,7 @@
 	)
 	(hierarchical_label "G2_DATA"
 		(shape input)
-		(at 111.76 57.15 0)
+		(at 111.76 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -159192,7 +159203,7 @@
 	)
 	(hierarchical_label "SCL"
 		(shape input)
-		(at 111.76 82.55 0)
+		(at 111.76 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -159335,7 +159346,7 @@
 	)
 	(hierarchical_label "G2_LK"
 		(shape input)
-		(at 111.76 62.23 0)
+		(at 111.76 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -159401,7 +159412,7 @@
 	)
 	(hierarchical_label "~{OE}"
 		(shape input)
-		(at 111.76 69.85 0)
+		(at 111.76 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -159423,7 +159434,7 @@
 	)
 	(hierarchical_label "~{RESET}"
 		(shape input)
-		(at 111.76 72.39 0)
+		(at 111.76 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -159434,7 +159445,7 @@
 	)
 	(hierarchical_label "SDA"
 		(shape input)
-		(at 111.76 80.01 0)
+		(at 111.76 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)

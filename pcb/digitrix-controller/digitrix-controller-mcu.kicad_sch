@@ -637,6 +637,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -157428,7 +157568,7 @@
 	)
 	(text "Connected to I2C0"
 		(exclude_from_sim no)
-		(at 117.602 88.9 0)
+		(at 143.002 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -157605,6 +157745,12 @@
 		(uuid "b7cff48c-85d3-46a3-8f9d-0bb985c49f7f")
 	)
 	(junction
+		(at 128.27 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd565315-3820-4034-aab2-8b9e2050a069")
+	)
+	(junction
 		(at 85.09 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -157621,6 +157767,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc8db038-4e0b-4a2c-8f97-21889ae120b7")
+	)
+	(junction
+		(at 132.08 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "deae75e9-1f3e-405b-abd6-0964529b4b78")
 	)
 	(junction
 		(at 201.93 21.59)
@@ -157750,7 +157902,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 87.63) (xy 111.76 87.63)
+			(xy 109.22 87.63) (xy 128.27 87.63)
 		)
 		(stroke
 			(width 0)
@@ -157800,6 +157952,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 76.2) (xy 128.27 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f43b238-ef1e-4f98-abe6-285d11b4d62f")
+	)
+	(wire
+		(pts
 			(xy 45.72 69.85) (xy 60.96 69.85)
 		)
 		(stroke
@@ -157817,6 +157979,16 @@
 			(type default)
 		)
 		(uuid "129fa5ae-d5bf-4928-aeca-e2439da1cd8d")
+	)
+	(wire
+		(pts
+			(xy 132.08 86.36) (xy 132.08 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12acfc7d-2752-45fb-8f39-b5e1099aaf53")
 	)
 	(wire
 		(pts
@@ -157870,13 +158042,23 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 90.17) (xy 111.76 90.17)
+			(xy 109.22 90.17) (xy 132.08 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "203fc644-a0d9-455b-a347-7cd6458d3024")
+	)
+	(wire
+		(pts
+			(xy 128.27 86.36) (xy 128.27 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "225f68fd-3cea-4739-ad29-be8d873bcfd1")
 	)
 	(wire
 		(pts
@@ -158050,6 +158232,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 90.17) (xy 137.16 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dfbc1b6-11d8-4ac9-86e8-57e00b2372e9")
+	)
+	(wire
+		(pts
 			(xy 109.22 133.35) (xy 111.76 133.35)
 		)
 		(stroke
@@ -158220,6 +158412,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 87.63) (xy 137.16 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64bbee49-3569-430e-944a-e8d7fa7de486")
+	)
+	(wire
+		(pts
 			(xy 109.22 125.73) (xy 111.76 125.73)
 		)
 		(stroke
@@ -158337,6 +158539,16 @@
 			(type default)
 		)
 		(uuid "743f0ac7-f919-4835-8c3b-d83c3e2c5573")
+	)
+	(wire
+		(pts
+			(xy 132.08 76.2) (xy 132.08 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bab34c8-2104-4a97-90be-07dfa8697a03")
 	)
 	(wire
 		(pts
@@ -159203,7 +159415,7 @@
 	)
 	(hierarchical_label "SCL"
 		(shape input)
-		(at 111.76 90.17 0)
+		(at 137.16 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -159299,6 +159511,17 @@
 			(justify left)
 		)
 		(uuid "5f525cac-b630-418b-997b-ab4ae0990050")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 132.08 76.2 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c4e54bd-d95b-4bbb-b102-1e2cd781e90a")
 	)
 	(hierarchical_label "1V1"
 		(shape input)
@@ -159410,6 +159633,17 @@
 		)
 		(uuid "c1e96264-6b1d-44b2-9931-aabe62924696")
 	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 128.27 76.2 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2b344ca-f498-49a5-862d-8273e682d017")
+	)
 	(hierarchical_label "~{OE}"
 		(shape input)
 		(at 111.76 82.55 0)
@@ -159445,7 +159679,7 @@
 	)
 	(hierarchical_label "SDA"
 		(shape input)
-		(at 111.76 87.63 0)
+		(at 137.16 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -160534,6 +160768,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 128.27 82.55 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c6cc59f-4ddd-4290-baed-f0a9403765b0")
+		(property "Reference" "R106"
+			(at 126.746 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 126.746 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 130.048 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 128.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
+			(at 128.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c99dbee-fd85-4edf-a271-0cad727cdde9")
+		)
+		(pin "2"
+			(uuid "2873b5f4-02e6-41ed-9c2a-dadab97999e9")
+		)
+		(instances
+			(project "digitrix-controller"
+				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/bdb11288-2aa7-4303-bb5b-d509b5086804"
+					(reference "R106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 43.18 72.39 90)
 		(mirror x)
@@ -161144,6 +161471,98 @@
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/bdb11288-2aa7-4303-bb5b-d509b5086804"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 132.08 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "971684d9-28f5-4006-8cb3-41f10bf1cece")
+		(property "Reference" "R109"
+			(at 133.604 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 133.604 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 130.302 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 132.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
+			(at 132.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf1b98b0-e96c-4214-b5ce-818344b1732d")
+		)
+		(pin "2"
+			(uuid "4b18ee58-a3dc-4fdd-834d-7661a0d338db")
+		)
+		(instances
+			(project "digitrix-controller"
+				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/bdb11288-2aa7-4303-bb5b-d509b5086804"
+					(reference "R109")
 					(unit 1)
 				)
 			)

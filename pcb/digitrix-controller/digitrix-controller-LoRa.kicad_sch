@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "ecd87756-2db3-46aa-ac02-ef2a0dff82af")
+	(uuid "5dbc5757-997f-408d-a466-0124b47928a6")
 	(paper "A4")
 	(title_block
 		(date "2026-12-03")
@@ -14458,6 +14458,29 @@
 				)
 			)
 		)
+	)
+	(rectangle
+		(start 39.37 27.94)
+		(end 97.79 71.12)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bdabc326-6467-4d0b-8ed7-997c0bf7bb65")
+	)
+	(text "Wio-SX1262 LoRa module"
+		(exclude_from_sim no)
+		(at 39.37 72.898 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56575ef5-ba5e-4d54-9aa1-c69c1daf772e")
 	)
 	(no_connect
 		(at 81.28 50.8)

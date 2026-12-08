@@ -5052,133 +5052,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-	)
-	(rectangle
-		(start 259.08 13.97)
-		(end 283.21 31.75)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4c577307-7cd3-4030-9a2a-66d976ca2232")
 	)
 	(rectangle
 		(start 247.65 41.91)
@@ -5191,17 +5064,6 @@
 			(type none)
 		)
 		(uuid "87bcb7b7-db5a-4944-88d2-f628368d01b2")
-	)
-	(text "PWR Flags for ERC"
-		(exclude_from_sim no)
-		(at 259.08 33.528 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0a28f008-835c-4ef3-8066-4949fe21f136")
 	)
 	(text "Mounting holes"
 		(exclude_from_sim no)
@@ -5332,16 +5194,6 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 21.59) (xy 276.86 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27e08242-663e-45cb-acd5-d5a41db462b5")
-	)
-	(wire
-		(pts
 			(xy 92.71 48.26) (xy 95.25 48.26)
 		)
 		(stroke
@@ -5469,16 +5321,6 @@
 			(type default)
 		)
 		(uuid "6958fd6c-3afd-4323-bc9d-d9a3aaba1b39")
-	)
-	(wire
-		(pts
-			(xy 265.43 21.59) (xy 265.43 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "695e5b37-fc44-4a07-b26d-61424b9c5091")
 	)
 	(wire
 		(pts
@@ -6047,17 +5889,6 @@
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 265.43 24.13 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9ea5c1e5-b9fe-416e-a7b4-323a14e9c9d9")
-	)
-	(hierarchical_label "3V3"
-		(shape input)
 		(at 92.71 73.66 180)
 		(effects
 			(font
@@ -6177,17 +6008,6 @@
 		)
 		(uuid "cdc7f6ac-9478-4ad5-91c6-82449fa670ee")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 276.86 24.13 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f3509a34-5f45-44a2-b08c-4f3f9e88676b")
-	)
 	(hierarchical_label "G6_DATA"
 		(shape input)
 		(at 92.71 81.28 180)
@@ -6209,90 +6029,6 @@
 			(justify left)
 		)
 		(uuid "fc6fde8b-0a30-455a-85ac-0e96542de2de")
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 276.86 21.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0decc99e-f4b8-4a4b-a42e-f208537c6914")
-		(property "Reference" "#FLG02"
-			(at 276.86 19.685 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 276.86 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-24_W7.62mm"
-			(at 276.86 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 276.86 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "43b9c56b-9cb4-4060-9ee6-487a7bbcf7cd")
-		)
-		(instances
-			(project "digitrix-front_end"
-				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/54d07c5f-969e-47e1-bf8c-9c10a3d59c7b"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-			(project "digitrix-controller"
-				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d9038571-58cc-40b3-99d5-2c397c98b8fd"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
@@ -6368,90 +6104,6 @@
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d9038571-58cc-40b3-99d5-2c397c98b8fd"
 					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 265.43 21.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "57f1eeab-f632-4864-bef6-11a946bd77bd")
-		(property "Reference" "#FLG01"
-			(at 265.43 19.685 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 265.43 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-24_W7.62mm"
-			(at 265.43 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 265.43 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe18833a-91b7-4892-8c55-052b740ed4f2")
-		)
-		(instances
-			(project "digitrix-front_end"
-				(path "/c6da4c1a-c1c3-4c02-a6ca-2446d9e1866c/54d07c5f-969e-47e1-bf8c-9c10a3d59c7b"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-			(project "digitrix-controller"
-				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d9038571-58cc-40b3-99d5-2c397c98b8fd"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)

@@ -569,6 +569,10 @@
       {
         "netclass": "USB_D",
         "pattern": "*USB_D*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*VBUS*"
       }
     ]
   },
@@ -713,7 +717,7 @@
         "uuid": "d7dd8bc2-bbf7-41ba-99c4-72731ea281d6"
       }
     ],
-    "used_designators": "U1-2,U14-15,#PWR1,#PWR48-61,L1-2,H1-6,SW1,C1-34,#FLG1-2,R1-7,R103-114,Y1,J1-3,D7-8",
+    "used_designators": "U1-2,U14-15,#PWR1,#PWR48-61,L1-2,H1-6,SW1,C1-36,#FLG1-5,R1-7,R103-114,Y1,J1-3,D7-8",
     "variants": []
   },
   "sheets": [
@@ -736,6 +740,10 @@
     [
       "d4d2f9e6-1f55-4acb-a135-578947c1b558",
       "digitrix-controller-power"
+    ],
+    [
+      "d3ed0158-0a9f-424e-a644-e749b91a5bd1",
+      "digitrix-controller-RTC"
     ]
   ],
   "text_variables": {

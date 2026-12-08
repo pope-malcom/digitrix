@@ -158159,6 +158159,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 52.07) (xy 111.76 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "604fe820-2892-4e55-9142-ee16521ceaa2")
+	)
+	(wire
+		(pts
 			(xy 85.09 152.4) (xy 85.09 154.94)
 		)
 		(stroke
@@ -158759,6 +158769,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 54.61) (xy 111.76 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccc42c9b-e89a-4e16-98c0-c866b5731b18")
+	)
+	(wire
+		(pts
 			(xy 201.93 29.21) (xy 201.93 31.75)
 		)
 		(stroke
@@ -159126,6 +159146,17 @@
 		)
 		(uuid "0efeef24-ab5c-4970-a6ed-2fcca16c523f")
 	)
+	(hierarchical_label "~{RTCINT}"
+		(shape input)
+		(at 111.76 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1938baf9-a884-4c52-b62a-d4c079be8f96")
+	)
 	(hierarchical_label "GND"
 		(shape input)
 		(at 262.89 54.61 270)
@@ -159356,6 +159387,17 @@
 			(justify right)
 		)
 		(uuid "be91cbcc-30fd-4641-a4f4-8d289dce19d4")
+	)
+	(hierarchical_label "RTCCLK"
+		(shape input)
+		(at 111.76 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1e96264-6b1d-44b2-9931-aabe62924696")
 	)
 	(hierarchical_label "~{OE}"
 		(shape input)

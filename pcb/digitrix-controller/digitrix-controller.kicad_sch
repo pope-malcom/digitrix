@@ -12,10 +12,22 @@
 	)
 	(lib_symbols)
 	(junction
-		(at 88.9 147.32)
+		(at 52.07 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a87814e-0cf3-476b-9a63-81e64510a71f")
+	)
+	(junction
+		(at 66.04 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f0739e0-1b73-428f-8fe6-c683e1f4c226")
+	)
+	(junction
+		(at 77.47 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "686c9596-1faa-4ed0-9eb3-293e17c8e5aa")
 	)
 	(junction
 		(at 133.35 59.69)
@@ -41,7 +53,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 57.15) (xy 130.81 57.15)
+			(xy 52.07 57.15) (xy 130.81 57.15)
 		)
 		(stroke
 			(width 0)
@@ -71,6 +83,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 81.28) (xy 101.6 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c25678b-602a-4162-9025-101a62d8b316")
+	)
+	(wire
+		(pts
 			(xy 163.83 144.78) (xy 163.83 147.32)
 		)
 		(stroke
@@ -91,17 +113,17 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 96.52) (xy 74.93 147.32)
+			(xy 77.47 59.69) (xy 133.35 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "290a4153-457a-4a35-8fac-e7a7f35305f4")
+		(uuid "25d1f651-02a5-4843-bd26-97facf2cd47b")
 	)
 	(wire
 		(pts
-			(xy 77.47 80.01) (xy 77.47 59.69)
+			(xy 54.61 80.01) (xy 54.61 59.69)
 		)
 		(stroke
 			(width 0)
@@ -151,6 +173,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 78.74) (xy 93.98 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36ecfded-f748-4a26-bdfe-6d4a81680b3d")
+	)
+	(wire
+		(pts
 			(xy 142.24 147.32) (xy 163.83 147.32)
 		)
 		(stroke
@@ -191,7 +223,17 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 118.11) (xy 101.6 118.11)
+			(xy 77.47 59.69) (xy 77.47 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42ff0054-e790-4a1b-8c2a-bce8e9deda18")
+	)
+	(wire
+		(pts
+			(xy 68.58 118.11) (xy 101.6 118.11)
 		)
 		(stroke
 			(width 0)
@@ -211,7 +253,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 144.78) (xy 88.9 147.32)
+			(xy 66.04 144.78) (xy 66.04 147.32)
 		)
 		(stroke
 			(width 0)
@@ -221,7 +263,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 59.69) (xy 133.35 59.69)
+			(xy 54.61 59.69) (xy 77.47 59.69)
 		)
 		(stroke
 			(width 0)
@@ -238,16 +280,6 @@
 			(type default)
 		)
 		(uuid "652b7716-b4c7-47b7-8cb0-2cfc9c350836")
-	)
-	(wire
-		(pts
-			(xy 88.9 147.32) (xy 142.24 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65ab2964-1adc-43be-8ba4-21d207b0223b")
 	)
 	(wire
 		(pts
@@ -291,6 +323,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 76.2) (xy 93.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88b432f3-97ab-43f8-a789-973726b6462b")
+	)
+	(wire
+		(pts
 			(xy 146.05 137.16) (xy 160.02 137.16)
 		)
 		(stroke
@@ -311,6 +353,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 99.06) (xy 52.07 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f617590-c06c-46ce-a6e0-e9523176ca08")
+	)
+	(wire
+		(pts
 			(xy 142.24 144.78) (xy 142.24 147.32)
 		)
 		(stroke
@@ -321,7 +373,17 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 120.65) (xy 101.6 120.65)
+			(xy 52.07 96.52) (xy 52.07 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b149dc62-0f59-4537-8799-a414383ae21e")
+	)
+	(wire
+		(pts
+			(xy 68.58 120.65) (xy 101.6 120.65)
 		)
 		(stroke
 			(width 0)
@@ -341,7 +403,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 57.15) (xy 74.93 80.01)
+			(xy 52.07 57.15) (xy 52.07 80.01)
 		)
 		(stroke
 			(width 0)
@@ -361,7 +423,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 96.52) (xy 88.9 107.95)
+			(xy 66.04 96.52) (xy 66.04 107.95)
 		)
 		(stroke
 			(width 0)
@@ -401,7 +463,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 147.32) (xy 88.9 147.32)
+			(xy 52.07 147.32) (xy 142.24 147.32)
 		)
 		(stroke
 			(width 0)
@@ -428,6 +490,26 @@
 			(type default)
 		)
 		(uuid "e44f5efa-bc44-4019-bd39-3d08f3d4dcb7")
+	)
+	(wire
+		(pts
+			(xy 77.47 86.36) (xy 77.47 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8b48a9d-34a0-4d10-9c20-9df37e745429")
+	)
+	(wire
+		(pts
+			(xy 91.44 83.82) (xy 101.6 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e92b413a-5ef2-4460-a43f-cec60ff45442")
 	)
 	(wire
 		(pts
@@ -459,6 +541,46 @@
 		)
 		(uuid "fcd89c11-a2c9-4ca2-af78-c1f363db35b8")
 	)
+	(label "SDA"
+		(at 148.59 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "380f3a20-2789-4b3d-b8c9-6b4ba1deb913")
+	)
+	(label "SDA"
+		(at 93.98 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "628f1478-1541-47bc-85bc-4a3e93a60f83")
+	)
+	(label "SCL"
+		(at 148.59 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "984bab98-8a50-4f9f-a14f-8127e97481b2")
+	)
+	(label "SCL"
+		(at 93.98 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a234831c-dc64-4409-a307-3e6bfdfea7bb")
+	)
 	(sheet
 		(at 101.6 62.23)
 		(size 44.45 82.55)
@@ -466,7 +588,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -798,6 +919,26 @@
 				(justify right)
 			)
 		)
+		(pin "RTCCLK" input
+			(at 101.6 81.28 180)
+			(uuid "abc5fb16-b680-4042-ac74-02d23cfe0189")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RTCINT}" input
+			(at 101.6 83.82 180)
+			(uuid "448e0af0-50c7-4185-ae36-c76dfad4aede")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6"
@@ -807,7 +948,113 @@
 		)
 	)
 	(sheet
-		(at 72.39 80.01)
+		(at 74.93 66.04)
+		(size 16.51 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d3ed0158-0a9f-424e-a644-e749b91a5bd1")
+		(property "Sheetname" "digitrix-controller-RTC"
+			(at 74.168 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "digitrix-controller-RTC.kicad_sch"
+			(at 74.93 86.9446 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3" input
+			(at 77.47 66.04 90)
+			(uuid "94edbe7a-54f7-4df9-bd93-9ef146f659cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 77.47 86.36 270)
+			(uuid "109b476e-ef95-4605-80e6-218a7c3fb0be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 91.44 78.74 0)
+			(uuid "3840326d-5887-4ba2-a3ca-fcd80f4f5718")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 91.44 76.2 0)
+			(uuid "028e691b-06d2-4a31-bafa-bf00949b02a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RTCCLK" input
+			(at 91.44 81.28 0)
+			(uuid "dc474b92-5aa3-44f6-b2e4-dfe65c9e663b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{RTCINT}" input
+			(at 91.44 83.82 0)
+			(uuid "1455dafb-2993-427b-a372-da2a19f945b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "digitrix-controller"
+				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 49.53 80.01)
 		(size 19.05 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -822,7 +1069,7 @@
 		)
 		(uuid "d4d2f9e6-1f55-4acb-a135-578947c1b558")
 		(property "Sheetname" "digitrix-controller-power"
-			(at 71.374 96.52 90)
+			(at 48.514 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -833,7 +1080,7 @@
 			)
 		)
 		(property "Sheetfile" "digitrix-controller-power.kicad_sch"
-			(at 72.39 97.1046 0)
+			(at 49.53 97.1046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -845,7 +1092,7 @@
 			)
 		)
 		(pin "1V1" input
-			(at 74.93 80.01 90)
+			(at 52.07 80.01 90)
 			(uuid "d7c821e7-7b04-4f34-92e4-cc32caf6253a")
 			(effects
 				(font
@@ -855,7 +1102,7 @@
 			)
 		)
 		(pin "3V3" input
-			(at 77.47 80.01 90)
+			(at 54.61 80.01 90)
 			(uuid "fa4cb5b9-cc15-4ac6-9c75-0e8bdc465d1e")
 			(effects
 				(font
@@ -865,7 +1112,7 @@
 			)
 		)
 		(pin "GND" input
-			(at 74.93 96.52 270)
+			(at 52.07 96.52 270)
 			(uuid "4ed69485-849f-4fdd-aced-620a71716b8f")
 			(effects
 				(font
@@ -875,7 +1122,7 @@
 			)
 		)
 		(pin "VBUS" input
-			(at 88.9 96.52 270)
+			(at 66.04 96.52 270)
 			(uuid "02ebc2e3-b4b4-4817-a453-545d206c2bbd")
 			(effects
 				(font
@@ -908,7 +1155,7 @@
 		)
 		(uuid "d9038571-58cc-40b3-99d5-2c397c98b8fd")
 		(property "Sheetname" "digitrix-controller-connector"
-			(at 158.242 61.976 0)
+			(at 192.278 91.186 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1209,7 +1456,7 @@
 		)
 	)
 	(sheet
-		(at 78.74 107.95)
+		(at 55.88 107.95)
 		(size 12.7 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1224,7 +1471,7 @@
 		)
 		(uuid "f3310e95-e5be-4e54-bf7f-9393dfd632f4")
 		(property "Sheetname" "digitrix-controller-usb"
-			(at 78.232 144.78 90)
+			(at 55.372 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1235,7 +1482,7 @@
 			)
 		)
 		(property "Sheetfile" "digitrix-controller-usb.kicad_sch"
-			(at 78.74 104.14 0)
+			(at 55.88 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1247,7 +1494,7 @@
 			)
 		)
 		(pin "GND" input
-			(at 88.9 144.78 270)
+			(at 66.04 144.78 270)
 			(uuid "ad97ebd9-3385-4a70-89bd-d99fb71380e5")
 			(effects
 				(font
@@ -1257,7 +1504,7 @@
 			)
 		)
 		(pin "VBUS" input
-			(at 88.9 107.95 90)
+			(at 66.04 107.95 90)
 			(uuid "99913b6f-d56b-40c1-9d2c-81ca3dd38c97")
 			(effects
 				(font
@@ -1267,7 +1514,7 @@
 			)
 		)
 		(pin "USB_D-" input
-			(at 91.44 120.65 0)
+			(at 68.58 120.65 0)
 			(uuid "34b429e2-9ffa-4d0f-bfbb-83f2a1152c7d")
 			(effects
 				(font
@@ -1277,7 +1524,7 @@
 			)
 		)
 		(pin "USB_D+" input
-			(at 91.44 118.11 0)
+			(at 68.58 118.11 0)
 			(uuid "1405483a-64a8-45a0-804a-c2ef7e4aba32")
 			(effects
 				(font

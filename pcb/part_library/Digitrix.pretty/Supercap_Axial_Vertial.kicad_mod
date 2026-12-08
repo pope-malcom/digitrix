@@ -1,0 +1,186 @@
+(footprint "Supercap_Axial_Vertial"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Generic footprint for a vertically mounted axial supercap")
+	(property "Reference" "C**"
+		(at 0 -6.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c803915c-38a9-44ad-b096-b979857c1190")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Supercap - vertical axial"
+		(at 0 7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "eb0eaaf2-60be-4c84-8b39-afa20652cc95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e9301b3-72b5-4eb2-b12c-ef99c39a95ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b6f7232-c12a-465f-b75c-8b897637453f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.5 -4.5)
+		(end -4.5 -2.5)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "04aef133-ff7b-4def-bc25-6a8ecd2c05a4")
+	)
+	(fp_line
+		(start -3.5 -3.5)
+		(end -5.5 -3.5)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5bd226ed-09f2-4bb6-9d32-b84cc06421a5")
+	)
+	(fp_line
+		(start -2.5 -1.5)
+		(end -2.5 -5.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8c36382e-1204-4f18-acec-4db1ee0b2ed4")
+	)
+	(fp_line
+		(start -2.5 5.75)
+		(end -2.5 1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "dd48d4be-4355-4523-bbeb-43e24f57dfd7")
+	)
+	(fp_line
+		(start -2.5 5.75)
+		(end 2.5 5.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "35509f7f-4917-406f-8f72-95a2725e42cf")
+	)
+	(fp_line
+		(start 2.5 -5.75)
+		(end -2.5 -5.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f21fc196-9e56-4028-973d-03438d4be0f1")
+	)
+	(fp_line
+		(start 2.5 -5.75)
+		(end 2.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "65cd3f0c-8c57-4ff9-9a97-cb0fd3abbdd6")
+	)
+	(fp_line
+		(start 2.5 1.5)
+		(end 2.5 5.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5260ab22-40b7-4fcf-814a-08beac119ba1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 8.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7f057035-74fd-4c29-9c65-448e77710504")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -2.5 0 90)
+		(size 2 1.2)
+		(drill oval 1.25 0.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.2)
+		(uuid "9d87185d-735c-4c6b-a463-1aa567b84b25")
+	)
+	(pad "2" thru_hole roundrect
+		(at 2.5 0 90)
+		(size 2 1.2)
+		(drill oval 1.25 0.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.2)
+		(uuid "8c07a0d5-d883-4c2a-970f-d1b6bf142170")
+	)
+	(group ""
+		(uuid "291dcae8-b367-4fdd-a363-a5b3266cec74")
+		(members "65cd3f0c-8c57-4ff9-9a97-cb0fd3abbdd6" "8c36382e-1204-4f18-acec-4db1ee0b2ed4"
+			"f21fc196-9e56-4028-973d-03438d4be0f1"
+		)
+	)
+	(group ""
+		(uuid "8a86d318-e1f0-40eb-98e8-ad9e124f20c4")
+		(members "04aef133-ff7b-4def-bc25-6a8ecd2c05a4" "5bd226ed-09f2-4bb6-9d32-b84cc06421a5")
+	)
+	(group ""
+		(uuid "d350c79c-22d8-4f20-9380-9556cefbbe65")
+		(members "35509f7f-4917-406f-8f72-95a2725e42cf" "5260ab22-40b7-4fcf-814a-08beac119ba1"
+			"dd48d4be-4355-4523-bbeb-43e24f57dfd7"
+		)
+	)
+	(embedded_fonts no)
+)

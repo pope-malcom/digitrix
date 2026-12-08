@@ -336,7 +336,7 @@
 		)
 	)
 	(rectangle
-		(start 43.18 24.892)
+		(start 33.02 24.892)
 		(end 87.376 59.436)
 		(stroke
 			(width 0)
@@ -360,7 +360,7 @@
 	)
 	(text "Light Sensor"
 		(exclude_from_sim no)
-		(at 43.18 61.214 0)
+		(at 33.274 61.214 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -607,6 +607,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "I2C Addr" "I2C Addr: 0101001_b"
+			(at 54.102 44.196 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(pin "2"

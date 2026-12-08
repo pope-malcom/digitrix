@@ -1316,7 +1316,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Digitrix:Supercap_Axial_Vertial"
+		(property "Footprint" "Capacitor_THT:DX_5R5HxxxxU_D11.5mm_P10.00mm"
 			(at 71.12 44.45 0)
 			(hide yes)
 			(show_name no)

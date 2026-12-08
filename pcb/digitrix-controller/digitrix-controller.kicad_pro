@@ -573,6 +573,10 @@
       {
         "netclass": "Power",
         "pattern": "*VBUS*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*BACKUP*"
       }
     ]
   },

@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "2dcc0068-e78f-49b9-ae82-680df2b0d637")
+	(uuid "0efe5935-2cab-47a4-947f-fe5b234e9777")
 	(paper "A4")
 	(title_block
 		(date "2026-12-03")
@@ -264,7 +264,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin output line
 					(at 13.97 1.27 180)
 					(length 2.54)
 					(name "BUSY"
@@ -282,7 +282,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin bidirectional line
 					(at 13.97 3.81 180)
 					(length 2.54)
 					(name "DIO"

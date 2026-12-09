@@ -11,7 +11,7 @@
 		(company "S^{3}I")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x03"
+		(symbol "Connector_Generic_MountingPin:Conn_01x03_MountingPin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -31,14 +31,15 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x03_MountingPin"
+				(at 1.27 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -63,7 +64,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connectable mounting pin connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -85,7 +86,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -96,7 +97,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x03_1_1"
+			(symbol "Conn_01x03_MountingPin_1_1"
 				(rectangle
 					(start -1.27 3.81)
 					(end 1.27 -3.81)
@@ -139,6 +140,26 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.572) (xy 1.016 -4.572)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -4.191 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
 					)
 				)
 				(pin passive line
@@ -188,6 +209,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -157545,8 +157584,8 @@
 		)
 	)
 	(rectangle
-		(start 232.41 64.77)
-		(end 264.16 77.47)
+		(start 231.14 64.77)
+		(end 267.97 90.17)
 		(stroke
 			(width 0)
 			(type default)
@@ -157558,7 +157597,7 @@
 	)
 	(text "Debug header"
 		(exclude_from_sim no)
-		(at 247.904 78.994 0)
+		(at 247.904 91.694 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -157605,6 +157644,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "05eb805b-19b1-4035-9f7a-f93aef86e520")
+	)
+	(junction
+		(at 247.65 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "105a484f-3a9d-43b8-a3f6-c4ea44520cc7")
 	)
 	(junction
 		(at 72.39 30.48)
@@ -158318,6 +158363,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 78.74) (xy 247.65 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55e2544b-4480-4588-8233-2b9d91045364")
+	)
+	(wire
+		(pts
 			(xy 191.77 29.21) (xy 191.77 31.75)
 		)
 		(stroke
@@ -158418,7 +158473,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 73.66) (xy 242.57 73.66)
+			(xy 240.03 71.12) (xy 242.57 71.12)
 		)
 		(stroke
 			(width 0)
@@ -158718,6 +158773,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 71.12) (xy 240.03 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91763255-12bc-4216-8423-98588e2a6c6b")
+	)
+	(wire
+		(pts
 			(xy 50.8 105.41) (xy 53.34 105.41)
 		)
 		(stroke
@@ -158878,6 +158943,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 73.66) (xy 242.57 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8835c34-4e47-4991-ac23-b04931c2a0de")
+	)
+	(wire
+		(pts
 			(xy 248.92 49.53) (xy 248.92 52.07)
 		)
 		(stroke
@@ -158928,6 +159003,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 81.28) (xy 247.65 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b015bcdc-69ca-42b3-abd5-8dda45bcfe4e")
+	)
+	(wire
+		(pts
 			(xy 80.01 30.48) (xy 80.01 40.64)
 		)
 		(stroke
@@ -158948,16 +159033,6 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 71.12) (xy 242.57 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b352b00c-8dc6-4c16-befb-7de62967cfd5")
-	)
-	(wire
-		(pts
 			(xy 259.08 52.07) (xy 262.89 52.07)
 		)
 		(stroke
@@ -158968,7 +159043,17 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 68.58) (xy 242.57 68.58)
+			(xy 247.65 81.28) (xy 247.65 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b534232a-8ad7-4e52-a775-5791ca237b3e")
+	)
+	(wire
+		(pts
+			(xy 232.41 68.58) (xy 242.57 68.58)
 		)
 		(stroke
 			(width 0)
@@ -159287,12 +159372,12 @@
 		(uuid "ffa6a6f1-df07-4bd1-b6bb-374ce2764fe8")
 	)
 	(label "SWDIO"
-		(at 240.03 71.12 180)
+		(at 232.41 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "3d7aecb6-80cd-4a65-8ba3-ec0d3d69d869")
 	)
@@ -159307,12 +159392,12 @@
 		(uuid "44a0f7d4-de1d-45ca-b87e-266d83f08efb")
 	)
 	(label "SWCLK"
-		(at 240.03 68.58 180)
+		(at 232.41 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "9311d1dc-f52d-4f84-a0f4-19000be5f8d6")
 	)
@@ -159379,6 +159464,17 @@
 		)
 		(uuid "062a4241-8d14-4c82-86a8-67c53b92b3d9")
 	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 247.65 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "081ce8c4-55b0-4dfc-b038-a6721c22031a")
+	)
 	(hierarchical_label "G2_CLK"
 		(shape input)
 		(at 111.76 77.47 0)
@@ -159433,17 +159529,6 @@
 			(justify left)
 		)
 		(uuid "0e21996d-b1fb-4a52-a378-09c9f9c86f99")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 240.03 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0eabfabc-1fb9-49c3-bd62-2943148d40cd")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -162423,7 +162508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
+		(lib_id "Connector_Generic_MountingPin:Conn_01x03_MountingPin")
 		(at 247.65 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -162433,9 +162518,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d73d9792-b6f6-48dc-87ae-f861cf11869b")
-		(property "Reference" "J1"
-			(at 250.19 69.8499 0)
+		(uuid "ca641938-e66c-41a3-aaaa-415e1a7d6a46")
+		(property "Reference" "J4"
+			(at 250.19 70.2055 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -162445,8 +162530,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03"
-			(at 250.19 72.3899 0)
+		(property "Value" "SM03B-SRSS-TB"
+			(at 250.19 72.7455 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -162456,7 +162541,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal"
 			(at 247.65 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -162478,7 +162563,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 247.65 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -162489,19 +162574,22 @@
 				)
 			)
 		)
+		(pin "1"
+			(uuid "d8257fde-1067-4631-a8ad-05c5553af2d5")
+		)
+		(pin "MP"
+			(uuid "1e78e84c-f424-4832-aa1b-09e53b9a6e1a")
+		)
 		(pin "3"
-			(uuid "3f4abe6d-c157-47ab-b244-51852b039263")
+			(uuid "0471e7fd-8e5b-4595-9ba7-63bef77396c1")
 		)
 		(pin "2"
-			(uuid "2e255813-fde8-442c-9721-512d20ef7a06")
-		)
-		(pin "1"
-			(uuid "5e13fe18-d656-41d6-beb3-747bca749bf3")
+			(uuid "51466283-3a55-41cf-a254-01e0ff50f6fd")
 		)
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/bdb11288-2aa7-4303-bb5b-d509b5086804"
-					(reference "J1")
+					(reference "J4")
 					(unit 1)
 				)
 			)

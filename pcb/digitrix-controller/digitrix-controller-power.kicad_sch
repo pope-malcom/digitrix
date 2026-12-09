@@ -34009,7 +34009,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2020"
+		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2525"
 			(at 111.76 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -34042,7 +34042,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C845002"
+		(property "LCSC Part #" "C1330829"
 			(at 111.76 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -35680,7 +35680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2020"
+		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2525"
 			(at 110.49 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -35713,7 +35713,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C845002"
+		(property "LCSC Part #" "C1330829"
 			(at 110.49 25.4 90)
 			(hide yes)
 			(show_name no)

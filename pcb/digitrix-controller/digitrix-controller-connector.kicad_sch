@@ -4929,6 +4929,105 @@
 				)
 			)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Mechanical:MountingHole_Pad"
 			(pin_numbers
 				(hide yes)
@@ -5117,10 +5216,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef75de14-4065-4244-9550-a9383e56a879")
-	)
-	(no_connect
-		(at 274.32 49.53)
-		(uuid "c166b4d5-af5c-46e4-b3d6-b36a76da35e9")
 	)
 	(wire
 		(pts
@@ -6031,85 +6126,6 @@
 		(uuid "fc6fde8b-0a30-455a-85ac-0e96542de2de")
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 274.32 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "42095142-a469-463d-8cb6-eedf3f1d5761")
-		(property "Reference" "H3"
-			(at 276.86 44.4499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M2_5"
-			(at 276.86 46.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
-			(at 274.32 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 274.32 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 274.32 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b850b709-5f21-4b82-a8c2-534f274897d6")
-		)
-		(instances
-			(project "digitrix-controller"
-				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d9038571-58cc-40b3-99d5-2c397c98b8fd"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Digitrix:DF12NB-40DS-0.5V(51)")
 		(at 105.41 73.66 0)
 		(unit 1)
@@ -6121,7 +6137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "772542b7-ec95-4c0c-b032-55c305dadd71")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 105.41 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6341,7 +6357,7 @@
 			)
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d9038571-58cc-40b3-99d5-2c397c98b8fd"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -6737,6 +6753,82 @@
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d9038571-58cc-40b3-99d5-2c397c98b8fd"
 					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 274.32 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eed4366c-d094-42bc-8833-1420ce851c08")
+		(property "Reference" "H3"
+			(at 276.86 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2_5"
+			(at 276.86 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm_Pad"
+			(at 274.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 274.32 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "digitrix-controller"
+				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d9038571-58cc-40b3-99d5-2c397c98b8fd"
+					(reference "H3")
 					(unit 1)
 				)
 			)

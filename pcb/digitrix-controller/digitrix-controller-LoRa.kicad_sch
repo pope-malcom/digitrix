@@ -14708,7 +14708,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aac50c22-25cf-489f-bb8a-3cb46eea87ea")
-		(property "Reference" "U3"
+		(property "Reference" "U5"
 			(at 69.4533 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14802,7 +14802,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/cd33e00c-e77b-4432-8e12-dc8b8553a3a3"
-					(reference "U3")
+					(reference "U5")
 					(unit 1)
 				)
 			)

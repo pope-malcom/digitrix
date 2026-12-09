@@ -33202,7 +33202,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1993d616-2341-452d-9fab-89cdd04b0b23")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG01"
 			(at 241.3 20.955 0)
 			(hide yes)
 			(show_name no)
@@ -33262,7 +33262,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "#FLG04")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -33279,7 +33279,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a21a6cf-6a86-4245-b129-663477187a2a")
-		(property "Reference" "R103"
+		(property "Reference" "R10"
 			(at 139.954 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33354,7 +33354,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "R103")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -33372,7 +33372,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1cfeb17e-13f8-4ecc-9a36-11520d36169b")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG02"
 			(at 252.73 20.955 0)
 			(hide yes)
 			(show_name no)
@@ -33432,7 +33432,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "#FLG03")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -33449,7 +33449,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33f24cb3-6695-4575-a5fd-6dc3ec563393")
-		(property "Reference" "C21"
+		(property "Reference" "C23"
 			(at 108.204 45.7835 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33524,7 +33524,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C21")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -33542,7 +33542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "356509ba-037a-4254-8495-ce2d1ff799c0")
-		(property "Reference" "C30"
+		(property "Reference" "C26"
 			(at 70.866 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33617,7 +33617,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C30")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -33634,7 +33634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45bce5c5-3113-4123-bf6f-bee67aaa09f7")
-		(property "Reference" "C26"
+		(property "Reference" "C29"
 			(at 29.21 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33709,7 +33709,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C26")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -33726,7 +33726,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4899dcac-7b68-45cc-8876-df305afc63cc")
-		(property "Reference" "C17"
+		(property "Reference" "C20"
 			(at 29.21 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33801,7 +33801,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C17")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -33819,7 +33819,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4980733c-dd11-4a86-87c4-cb1cba6c0181")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG04"
 			(at 275.59 20.955 0)
 			(hide yes)
 			(show_name no)
@@ -33879,7 +33879,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "#FLG02")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -33896,7 +33896,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bdf7866-c2de-43aa-be08-5d73ac7d5110")
-		(property "Reference" "C25"
+		(property "Reference" "C19"
 			(at 130.81 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33971,7 +33971,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C25")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -34079,7 +34079,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55cc0950-6038-454d-b02a-8bd99d68f322")
-		(property "Reference" "C23"
+		(property "Reference" "C18"
 			(at 119.38 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34154,7 +34154,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C23")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -34172,7 +34172,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58d12eb8-9616-4bd3-a515-2595b843684b")
-		(property "Reference" "U15"
+		(property "Reference" "U3"
 			(at 86.36 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34276,7 +34276,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "U15")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -34293,7 +34293,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c25dc87-4acc-4b05-b505-86c6270f726c")
-		(property "Reference" "C19"
+		(property "Reference" "C22"
 			(at 52.07 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34368,7 +34368,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C19")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -34386,7 +34386,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6160a2d4-b6af-4569-af43-3f7c0e6ef9df")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG03"
 			(at 264.16 20.955 0)
 			(hide yes)
 			(show_name no)
@@ -34446,7 +34446,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "#FLG01")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -34463,7 +34463,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61da72ac-ed8f-47e9-a7f2-2f589d82274a")
-		(property "Reference" "C18"
+		(property "Reference" "C21"
 			(at 40.64 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34538,7 +34538,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C18")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -34555,7 +34555,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69dce42b-4a22-4bbd-b900-33f65431ccf2")
-		(property "Reference" "C32"
+		(property "Reference" "C27"
 			(at 119.38 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34630,7 +34630,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C32")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -34647,7 +34647,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86d3e4e2-030b-4dce-ad0b-76cab24492ae")
-		(property "Reference" "D8"
+		(property "Reference" "D2"
 			(at 107.188 105.156 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34722,7 +34722,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "D8")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -34739,7 +34739,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a8cf3ac-cd3c-492c-a515-abbf2ffca2ab")
-		(property "Reference" "C27"
+		(property "Reference" "C30"
 			(at 40.64 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34814,7 +34814,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C27")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -34831,7 +34831,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "951fb2ff-eff4-49d2-88c8-233562cc846e")
-		(property "Reference" "R112"
+		(property "Reference" "R14"
 			(at 139.954 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34906,7 +34906,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "R112")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -34923,7 +34923,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3db3cb3-8f20-4e11-95c2-e6d676186553")
-		(property "Reference" "R114"
+		(property "Reference" "R17"
 			(at 139.954 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34998,7 +34998,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "R114")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -35015,7 +35015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6283e5b-2c48-4543-a3f3-6dbf7556f71f")
-		(property "Reference" "R111"
+		(property "Reference" "R16"
 			(at 106.934 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35090,7 +35090,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "R111")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -35107,7 +35107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8083fb5-b945-49b0-9899-9edac46c2f83")
-		(property "Reference" "R105"
+		(property "Reference" "R11"
 			(at 139.954 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35182,7 +35182,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "R105")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -35199,7 +35199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b79b4646-c0e9-4d18-82f9-004204dbe49b")
-		(property "Reference" "C34"
+		(property "Reference" "C28"
 			(at 130.81 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35274,7 +35274,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C34")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -35383,7 +35383,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7d9f325-a9ed-44c6-a045-666124a66e24")
-		(property "Reference" "R113"
+		(property "Reference" "R15"
 			(at 139.954 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35458,7 +35458,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "R113")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -35475,7 +35475,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd3b429c-ed39-4203-8fab-c37b0e7ba6bc")
-		(property "Reference" "R108"
+		(property "Reference" "R13"
 			(at 139.954 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35550,7 +35550,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "R108")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -35567,7 +35567,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de940f14-7670-4339-8027-aab0c8a410e2")
-		(property "Reference" "C28"
+		(property "Reference" "C31"
 			(at 52.07 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35642,7 +35642,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C28")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -35750,7 +35750,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e59f2c9e-fc09-4fc8-ada4-a7db5b01eb73")
-		(property "Reference" "C31"
+		(property "Reference" "C32"
 			(at 108.204 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35825,7 +35825,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C31")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -35843,7 +35843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e682a673-6fd9-4ebf-aee1-05702c6f7beb")
-		(property "Reference" "U14"
+		(property "Reference" "U2"
 			(at 86.36 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35947,7 +35947,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "U14")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -35965,7 +35965,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e703b95a-f099-4a75-8e91-550513685ad7")
-		(property "Reference" "D7"
+		(property "Reference" "D1"
 			(at 102.616 30.226 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36040,7 +36040,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "D7")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -36150,7 +36150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9122b8f-96ad-4225-8d5b-9b07ed946c96")
-		(property "Reference" "C20"
+		(property "Reference" "C17"
 			(at 70.866 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36225,7 +36225,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C20")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -36242,7 +36242,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9ee3a0c-c154-4b75-a5d5-27db079862fa")
-		(property "Reference" "C22"
+		(property "Reference" "C25"
 			(at 74.93 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36317,7 +36317,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C22")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -36334,7 +36334,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9fb09af-5eae-48ad-89ab-046774a671f5")
-		(property "Reference" "R107"
+		(property "Reference" "R12"
 			(at 106.934 55.9435 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36409,7 +36409,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "R107")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -36426,7 +36426,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fef92f6e-eee7-4487-88e8-0d0978f3255d")
-		(property "Reference" "C29"
+		(property "Reference" "C34"
 			(at 74.93 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36501,7 +36501,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d4d2f9e6-1f55-4acb-a135-578947c1b558"
-					(reference "C29")
+					(reference "C34")
 					(unit 1)
 				)
 			)

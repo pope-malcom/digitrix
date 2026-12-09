@@ -1126,7 +1126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14b4eecc-2729-4e5b-b27c-3786b80fe8d6")
-		(property "Reference" "R104"
+		(property "Reference" "R18"
 			(at 44.196 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1201,7 +1201,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d3ed0158-0a9f-424e-a644-e749b91a5bd1"
-					(reference "R104")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -1479,7 +1479,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eecf9a92-c54a-4667-815f-f70e786e7509")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 65.6433 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1583,7 +1583,7 @@
 		(instances
 			(project "digitrix-controller"
 				(path "/d7dd8bc2-bbf7-41ba-99c4-72731ea281d6/d3ed0158-0a9f-424e-a644-e749b91a5bd1"
-					(reference "U2")
+					(reference "U4")
 					(unit 1)
 				)
 			)

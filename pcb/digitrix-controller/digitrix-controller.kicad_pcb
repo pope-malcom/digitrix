@@ -394,6 +394,19 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53ed3ff1-fbdb-4250-94ad-b6833bfadc43")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d4d2f9e6-1f55-4acb-a135-578947c1b558/58d12eb8-9616-4bd3-a515-2595b843684b")
 		(sheetname "/digitrix-controller-power/")
 		(sheetfile "digitrix-controller-power.kicad_sch")
@@ -794,6 +807,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1d266b9a-2f6b-46c1-be2c-9f49ae594c45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cf31ee4-a32d-4aa2-a38d-8098bbea8fac")
 			(effects
 				(font
 					(size 1 1)
@@ -3706,6 +3732,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3e8d4f79-a051-4433-bf63-1fc58f1851b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Position Offset" "0, 1.3335"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54b8d30e-364c-48da-80d9-a9a05dd1d7f8")
 			(effects
 				(font
 					(size 1 1)
@@ -14272,6 +14311,19 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f8e83fe-a455-468c-b1da-ac8bf0c1e9f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d4d2f9e6-1f55-4acb-a135-578947c1b558/e682a673-6fd9-4ebf-aee1-05702c6f7beb")
 		(sheetname "/digitrix-controller-power/")
 		(sheetfile "digitrix-controller-power.kicad_sch")
@@ -15394,6 +15446,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "de87872f-94bc-4289-bded-453a7c6b63cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a31707c-41bf-4fbe-a61e-b055312f10e1")
 			(effects
 				(font
 					(size 1 1)

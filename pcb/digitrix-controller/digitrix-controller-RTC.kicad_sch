@@ -1293,7 +1293,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5c663b10-8201-4140-aae4-07e6e7d7fc06")
 		(property "Reference" "C36"

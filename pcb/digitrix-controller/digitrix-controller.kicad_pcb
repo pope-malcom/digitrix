@@ -8305,7 +8305,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 11.3 2)
@@ -12374,7 +12374,7 @@
 				)
 			)
 		)
-		(property "Value" "DF12NB_5.0_-40DP-0.5V_51_"
+		(property "Value" "DF12NB-40DS-0.5V(51)"
 			(at 0 4.2 180)
 			(layer "F.Fab")
 			(uuid "a97ea394-0812-4948-b8b6-6c4c24ff713d")

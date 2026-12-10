@@ -161734,7 +161734,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "5.1kΩ"
 			(at 126.746 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -161778,7 +161778,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C25905"
 			(at 128.27 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -162442,7 +162442,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "5.1kΩ"
 			(at 133.604 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -162486,7 +162486,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C25905"
 			(at 132.08 82.55 0)
 			(hide yes)
 			(show_name no)

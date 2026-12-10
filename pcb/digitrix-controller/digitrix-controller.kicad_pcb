@@ -12206,7 +12206,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "5.1kΩ"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "ef2c129e-bee2-4cbd-875f-320b9331653d")
@@ -12251,7 +12251,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C25905"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14610,7 +14610,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "5.1kΩ"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "f4db5bad-3c17-4bbe-84de-781cbb52ae1f")
@@ -14655,7 +14655,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C25905"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

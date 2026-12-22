@@ -162813,7 +162813,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "X322516MLB4SI"
+		(property "Value" "X322512MSB4SI"
 			(at 41.402 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -162879,7 +162879,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C13738"
+		(property "LCSC Part #" "C9002"
 			(at 45.72 105.41 0)
 			(hide yes)
 			(show_name no)

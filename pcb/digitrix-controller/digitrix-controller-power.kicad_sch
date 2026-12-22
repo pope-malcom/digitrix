@@ -34934,7 +34934,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "200Ω"
+		(property "Value" "2kΩ"
 			(at 139.954 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34978,7 +34978,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25087"
+		(property "LCSC Part #" "C4109"
 			(at 138.43 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -35394,7 +35394,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3kΩ"
+		(property "Value" "30kΩ"
 			(at 139.954 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35438,7 +35438,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C4211"
+		(property "LCSC Part #" "C22984"
 			(at 138.43 127 0)
 			(hide yes)
 			(show_name no)

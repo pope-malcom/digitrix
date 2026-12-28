@@ -56,3 +56,6 @@ devenv.local.yaml
 
 # pre-commit
 .pre-commit-config.yaml
+
+# Delaritive files
+firmware/pico_sdk_import.cmake

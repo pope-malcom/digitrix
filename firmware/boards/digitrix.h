@@ -16,8 +16,18 @@ pico_board_cmake_set(PICO_PLATFORM, rp2350)
 // --- RP2350 VARIANT ---
 #define PICO_RP2350A 1
 
-// --- FLASH ---
+// --------------------------------------------------------
+// This slows down the system clock to 48MHz (from 150MHz). It addresses a boot
+// fail bug (https://github.com/pope-malcom/digitrix/issues/1), and when that
+// hardware issue is corrected this will be removed
+//---------------------------------------------------------
+// --- CLOCK OVERRIDES ---
+#define SYS_CLK_HZ 48000000
+#define PLL_SYS_VCO_FREQ_HZ 1440000000
+#define PLL_SYS_POSTDIV1 6
+#define PLL_SYS_POSTDIV2 5
 
+// --- FLASH ---
 #define PICO_BOOT_STAGE2_CHOOSE_W25Q080 1
 #ifndef PICO_FLASH_SPI_CLKDIV
 #define PICO_FLASH_SPI_CLKDIV 2
